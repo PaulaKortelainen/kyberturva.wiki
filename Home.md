@@ -2,7 +2,8 @@
 
 VMWaren NAT-verkossa on valmiina TCP/IP-verkon ydinpalvelut. Koulun koneissa verkko on seuraavanlainen:
 
-![VMWareNATVerkko3 drawio](https://github.com/PaulaKortelainen/kyberturva/assets/115140923/f58f3ac9-9a17-46bb-b20c-1c97024089c3)
+
+![VMWareNATVerkko3 drawio](https://github.com/PaulaKortelainen/kyberturva/assets/115140923/bdebcd19-2b5b-4659-8c1a-a4417d220135)
 
 ## DNS-palvelimet 
 DNS-palvelimen tehtävänä on kertoa, mistä IP-osoitteesta palvelin löytyy. Esimerkiksi, jos käyttäjä kirjoittaa selaimen osoiteriville **www.raseko.fi**, selain ottaa yhteyden tietokoneen asetuksissa määriteltyyn DNS-palvelimeen ja kysyy siltä, mikä IP-osoite www.raseko.fi-koneella on. Jos oman koneen asetuksissa määritellään DNS-palvelin ei tiedä vastausta, se välittää kysymyksen eteenpäin seuraavalle DNS-palvelimille. Oletuksena DNS-palvelimena on VMWaren DNS-palvelin. Se välittää kysymyksen edelleen luokan DNS-palvelimille. Jos ne eivät osaa vastata, kysymys menee Rasekon Internet operaattorin DNS-palvelimille.
