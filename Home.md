@@ -4,7 +4,8 @@ VMWaren NAT-verkossa on valmiina TCP/IP-verkon ydinpalvelut. Koulun koneissa ver
 VMWares NAT network contains TCP/IP core services. Classroom computers has a following structure:
 
 
-![VMWareNATVerkko3 drawio](https://github.com/PaulaKortelainen/kyberturva/assets/115140923/bdebcd19-2b5b-4659-8c1a-a4417d220135)
+
+![VMWareNATVerkko3 drawio](https://github.com/PaulaKortelainen/kyberturva/assets/115140923/2e3f1c8a-cd74-4d63-9b3c-831ecfb6469d)
 
 
 ## DNS-palvelimet 
