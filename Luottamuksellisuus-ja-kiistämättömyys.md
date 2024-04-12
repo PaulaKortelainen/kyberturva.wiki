@@ -13,4 +13,4 @@ Suurissa organisaatioissa ei ole tarkoituksen mukaista määritellä käyttöoik
 * modify (M) muokkausoikeus
 * delete (D) tiedoston poisto-oikeus
 
-Lisäsksi voidaan määritellä vielä tarkempia oikeuksia, kuten tiedostolistaus-oikeus, attribuuttien ja laajennettujen attribuuttien katseluoikeudet.  
+Lisäsksi voidaan määritellä vielä tarkempia oikeuksia, kuten tiedostolistaus-oikeus, attribuuttien ja laajennettujen attribuuttien katseluoikeus.  
